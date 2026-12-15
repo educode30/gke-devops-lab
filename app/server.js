@@ -11,6 +11,6 @@ http
       return res.end("ok");
     }
     res.writeHead(200, { "Content-Type": "application/json" });
-    res.end(JSON.stringify({ message: "Hola desde GKE", version, env, pod: process.env.HOSTNAME }));
+    res.end(JSON.stringify({ message: "Desplegado con GitOps", version, env, pod: process.env.HOSTNAME }));
   })
   .listen(port, () => console.log(`listening on ${port}`));
