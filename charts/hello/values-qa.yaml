@@ -1,0 +1,7 @@
+# El pipeline de CI actualiza image.tag con el SHA del commit; Argo CD lo detecta y despliega
+replicaCount: 2
+env: qa
+image:
+  tag: latest
+service:
+  type: LoadBalancer

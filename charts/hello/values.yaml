@@ -1,0 +1,19 @@
+replicaCount: 1
+
+image:
+  repository: us-central1-docker.pkg.dev/sinuous-network-236305/apps/hello
+  tag: latest
+
+env: local
+
+service:
+  type: ClusterIP
+  port: 80
+
+resources:
+  requests:
+    cpu: 50m
+    memory: 64Mi
+  limits:
+    cpu: 200m
+    memory: 128Mi
