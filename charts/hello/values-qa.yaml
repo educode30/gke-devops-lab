@@ -2,6 +2,6 @@
 replicaCount: 2
 env: qa
 image:
-  tag: "no-existe"
+  tag: "8059a82ddb20654446feacf7561c76b7ad35efa4"
 service:
   type: LoadBalancer
