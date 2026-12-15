@@ -2,6 +2,6 @@
 replicaCount: 2
 env: qa
 image:
-  tag: latest
+  tag: "v1"
 service:
   type: LoadBalancer
